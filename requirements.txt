@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+openpyxl
+jupyter
+nbconvert
+ipykernel
